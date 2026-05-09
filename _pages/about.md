@@ -39,12 +39,12 @@ My recent work focuses on explicit, failure-aware, and context-budgeted strategy
   <br/><small>A relation-aware and training-free framework that distills multi-agent trajectories into structured memory cards and coordinates them under a context budget for efficient adaptation.</small>
 
 - **Preserving Smoothness in Dynamic Point-Feature Labeling**
-  <br/>**Zhixun Tan** et al.
+  <br/>Yilun Fan,**Zhixun Tan**,Ying Zhao, Fangfang Zhou et al.
   <br/>*IEEE TVCG 2026 (CCF-A) — In Submission*
   <br/><small>A shortest-path-based framework on candidate graphs with sliding-window conflict resolution that guarantees collision-free, temporally smooth label transitions for moving point features.</small>
 
 - **Preserving Identifiability in Overlap-Tolerant Point-Feature Label Placement**
-  <br/>**Zhixun Tan** et al.
+  <br/>Yilun Fan,Xianglei Lv,**Zhixun Tan**,Ying Zhao, Fangfang Zhou et al.
   <br/>*IJHCI 2026 (CCF-B) — Under Review*
   <br/><small>A controlled-overlap labeling framework with character-level identifiability modeling and spatial-hashing-accelerated greedy placement that maximizes label completeness in dense point-feature scenes.</small>
 
