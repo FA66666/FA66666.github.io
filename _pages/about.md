@@ -22,7 +22,7 @@ redirect_from:
 My research focuses on LLM-based autonomous agents, with emphasis on:
 
 - 🔬 **Agent Reasoning** — Planning, reasoning, and tool use in LLM-based autonomous agents
-- 🧩 **Agentic Memory** — Memory architectures for experience accumulation and long-horizon decision-making
+- 🧩 **Adaptive Agent Evolution** — Experience-guided mechanisms that let agents refine behavior across long-horizon environments
 - 🌍 **World Models** — World models for adaptive thinking and generalization across environments
 
 ### 🚀 Recent Work
@@ -33,9 +33,14 @@ My recent work focuses on explicit, failure-aware, and context-budgeted strategy
 
 # 🖨️ Preprints & In Submission
 
+- **ConMem: Structured Memory-Guided Adaptation in Training-Free Multi-Agent Systems**
+  <br/>**Zhixun Tan**, Qiang Chen, Tairan Huang, Yi Chen, Xiu xu
+  <br/>*NeurIPS 2026*
+  <br/><small>A relation-aware and training-free framework that distills multi-agent trajectories into structured memory cards and coordinates them under a context budget for efficient adaptation.</small>
+
 - **Preserving Smoothness in Dynamic Point-Feature Labeling**
   <br/>**Zhixun Tan** et al.
-  <br/>*IEEE TVCG 2026 (CCF-A) — Under Review*
+  <br/>*IEEE TVCG 2026 (CCF-A) — In Submission*
   <br/><small>A shortest-path-based framework on candidate graphs with sliding-window conflict resolution that guarantees collision-free, temporally smooth label transitions for moving point features.</small>
 
 - **Preserving Identifiability in Overlap-Tolerant Point-Feature Label Placement**
