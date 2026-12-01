@@ -1,4 +1,8 @@
-# Academic Pages
+# Zhixun Tan's academic homepage
+
+The homepage at `/` uses [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) by Yi Ren. Edit `_pages/about.md` for homepage content, `_config.yml` for the author profile, and `_data/navigation.yml` for homepage navigation. The AcadHomepage Sass and its license are in `_sass/acad-homepage/`.
+
+## Academic Pages
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
 ![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")

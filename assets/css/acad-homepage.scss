@@ -1,0 +1,148 @@
+---
+---
+
+/* AcadHomepage by Yi Ren, based on Minimal Mistakes by Michael Rose. */
+@import "vendor/breakpoint/breakpoint";
+@import "acad-homepage/variables";
+@import "acad-homepage/mixins";
+@import "vendor/susy/susy";
+
+@import "acad-homepage/reset";
+@import "acad-homepage/base";
+@import "acad-homepage/utilities";
+@import "acad-homepage/animations";
+@import "acad-homepage/tables";
+@import "acad-homepage/buttons";
+@import "acad-homepage/notices";
+@import "acad-homepage/masthead";
+@import "acad-homepage/navigation";
+@import "acad-homepage/footer";
+@import "acad-homepage/syntax";
+@import "acad-homepage/forms";
+@import "acad-homepage/page";
+@import "acad-homepage/archive";
+@import "acad-homepage/sidebar";
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";
+@import "acad-homepage/print";
+
+:root {
+  font-size: 100%;
+  scroll-padding-top: 6.5rem;
+
+  @include breakpoint($small) {
+    scroll-padding-top: 4.5rem;
+  }
+}
+
+.greedy-nav {
+  min-width: 0;
+
+  .visible-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+
+    a {
+      margin: 0;
+      color: $dark-gray;
+    }
+  }
+}
+
+.page--full-width {
+  width: 100%;
+  padding-left: 0;
+}
+
+.page__content {
+  #about-me {
+    margin-top: 0.5em;
+
+    &::before {
+      content: none;
+    }
+  }
+
+  h2 {
+    margin-top: 1.5em;
+    padding-bottom: 0.45em;
+    border-bottom: 1px solid $border-color;
+  }
+}
+
+.sidebar {
+  .author__name {
+    font-weight: bold;
+    line-height: 1.2;
+  }
+
+  .author__bio {
+    overflow-wrap: break-word;
+  }
+
+  .author__location {
+    white-space: normal;
+  }
+}
+
+@include breakpoint(max-width ($large - 1px)) {
+  .profile_box {
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+  }
+
+  .author__content {
+    flex: 1 1 10rem;
+    padding-left: 0;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    width: 100%;
+    cursor: auto;
+  }
+
+  .author__urls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+
+    &::before,
+    &::after {
+      display: none;
+    }
+
+    li,
+    a {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.paper-box {
+  padding: 1em 0;
+  border-bottom: 1px solid $border-color;
+}
+
+.paper-box:last-of-type {
+  border-bottom: 0;
+}
+
+.paper-box p:last-child {
+  margin-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .masthead,
+  #main {
+    animation: none;
+  }
+}

@@ -8,3 +8,13 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main: []
+
+homepage:
+  - title: "Homepage"
+    url: "#about-me"
+  - title: "Research"
+    url: "#-research-interests"
+  - title: "Preprints"
+    url: "#️-preprints--in-submission"
+  - title: "Education"
+    url: "#-educations"

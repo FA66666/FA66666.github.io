@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/acad-homepage.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+          <nav class="greedy-nav" aria-label="Homepage sections">
+            <ul class="visible-links">
+              {% for link in site.data.navigation.homepage %}
+                <li class="masthead__menu-item"><a href="{{ link.url | escape }}">{{ link.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      {% if page.author_profile %}
+        {% include acad-homepage/author-profile.html %}
+      {% endif %}
+      <article class="page {% unless page.author_profile %}page--full-width{% endunless %}">
+        <div class="page__inner-wrap">
+          <div class="page__content">
+            {{ content }}
+          </div>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
