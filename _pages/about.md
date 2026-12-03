@@ -11,7 +11,7 @@ redirect_from:
 
 # Hi there! I'm Zhixun Tan 👋 {#about-me}
 
-Undergraduate at Central South University (CSU) · AI Researcher
+I'm a computer science undergraduate at Central South University (CSU) with a research interest in embodied AI.
 
 My recent work, under the mentorship of [**Qiang Chen**](https://scholar.google.com/citations?hl=zh-CN&user=-8DdIhkAAAAJ&view_op=list_works), focuses on explicit, failure-aware, and context-budgeted strategy coordination for continual multi-agent adaptation through signed memory cards.
 
