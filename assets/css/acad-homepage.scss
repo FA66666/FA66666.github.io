@@ -36,6 +36,10 @@
   }
 }
 
+body {
+  background-color: $body-color;
+}
+
 .greedy-nav {
   min-width: 0;
 
