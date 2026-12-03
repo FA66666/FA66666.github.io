@@ -9,14 +9,11 @@
 
     <div class="author__content">
       <p class="author__name" itemprop="name">{{ author.name | escape }}</p>
-      {% if author.bio %}<p class="author__bio">{{ author.bio | escape }}</p>{% endif %}
+      {% if author.employer %}<p class="author__bio">{{ author.employer | escape }}</p>{% endif %}
     </div>
 
     <div class="author__urls-wrapper">
       <ul class="author__urls">
-        {% if author.location %}
-          <li class="author__location"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> {{ author.location | escape }}</li>
-        {% endif %}
         {% if author.email %}
           <li><a href="mailto:{{ author.email | escape }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
         {% endif %}
