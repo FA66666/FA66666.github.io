@@ -2,7 +2,7 @@
 permalink: /
 layout: acad-homepage
 title: "Homepage"
-description: "Zhixun Tan is an undergraduate researcher at Central South University interested in robot learning and embodied AI."
+description: "Zhixun Tan is an undergraduate researcher at Central South University interested in embodied AI."
 author_profile: true
 redirect_from:
   - /about/
@@ -17,7 +17,7 @@ My recent work, under the mentorship of [**Qiang Chen**](https://scholar.google.
 
 ## Research Interests
 
-I am interested in **robot learning** and **embodied AI**, particularly how robots can learn manipulation skills from human demonstrations and apply them to new tasks, objects, and environments. I am also interested in vision-language-action models for learning from human video and world models for predicting action outcomes and planning multi-step tasks.
+I am interested in **embodied AI**, particularly how robots can use human video demonstrations to perform manipulation tasks in unfamiliar environments. I want to explore how vision-language-action models can turn demonstrations and language instructions into robot actions, and how world models can help robots anticipate the effects of those actions and plan multi-step tasks.
 
 ## 🚀 Recent Work
 
