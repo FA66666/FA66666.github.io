@@ -10,7 +10,6 @@
     <div class="author__content">
       <p class="author__name" itemprop="name">{{ author.name | escape }}</p>
       {% if author.employer %}<p class="author__bio">{{ author.employer | escape }}</p>{% endif %}
-      {% if author.location %}<p class="author__location">{{ author.location | escape }}</p>{% endif %}
     </div>
 
     <div class="author__urls-wrapper">
