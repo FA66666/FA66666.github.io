@@ -12,8 +12,6 @@ redirect_from:
 I'm a computer science undergraduate at Central South University (CSU) with a research interest in embodied AI.
 {: #about-me}
 
-My recent work, under the mentorship of [**Qiang Chen**](https://scholar.google.com/citations?hl=zh-CN&user=-8DdIhkAAAAJ&view_op=list_works), focuses on explicit, failure-aware, and context-budgeted strategy coordination for continual multi-agent adaptation through signed memory cards.
-
 I am interested in **embodied AI**, particularly how robots can use human video demonstrations to perform manipulation tasks in unfamiliar environments. I want to explore how vision-language-action models can turn demonstrations and language instructions into robot actions, and how world models can help robots anticipate the effects of those actions and plan multi-step tasks.
 {: #research-interests}
 
