@@ -23,6 +23,7 @@ I am interested in **robot learning** and **embodied AI**, particularly how robo
 
 My recent work focuses on explicit, failure-aware, and context-budgeted strategy coordination for continual multi-agent adaptation through signed memory cards.
 
-## 📖 Educations
+## Educations
 
-- *2023.09 - Present*, Undergraduate, School of Computer Science and Engineering, **Central South University**, Changsha, China. Majoring in Computer Science and Technology.
+- *2023.09–2027.06*, B.S., Central South University, Changsha, China.
+- *2027.09–2032.06 (Expected)*, Ph.D., Shanghai Jiao Tong University, Shanghai, China.
