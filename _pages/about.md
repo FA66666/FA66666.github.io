@@ -12,7 +12,7 @@ redirect_from:
 I'm a computer science undergraduate at Central South University (CSU) with a research interest in embodied AI.
 {: #about-me}
 
-I am interested in **embodied AI**, particularly how robots can use human video demonstrations to perform manipulation tasks in unfamiliar environments. I want to explore how vision-language-action models can turn demonstrations and language instructions into robot actions, and how world models can help robots anticipate the effects of those actions and plan multi-step tasks.
+I am interested in **embodied AI**.
 {: #research-interests}
 
 ## Educations
