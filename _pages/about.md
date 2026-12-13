@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a computer science undergraduate at Central South University (CSU) with a research interest in embodied AI.
+I'm a computer science undergraduate at Central South University (CSU).
 {: #about-me}
 
 I am interested in **embodied AI**.
